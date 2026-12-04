@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ETF 집사</title>
+    <script>
+      // 테마는 시스템, 라이트, 다크 셋. 첫 화면이 그려지기 전에 정한다(DESIGN.md 1절).
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-BnJ5_m0w.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CswnlD0d.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
