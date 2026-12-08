@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "asof": "2026-12-08",
- "generated_at": "2026-12-08T16:23+09:00",
+ "generated_at": "2026-12-08T16:42+09:00",
  "round": {
   "id": 1,
   "start": "2026-12-07",
@@ -13,8 +13,8 @@
    "id": "gyonam",
    "name": "교남",
    "kr": {
-    "total": 500000000.0,
-    "cash": 500000000.0,
+    "total": 510511143.0,
+    "cash": 175070943.0,
     "data_date": "2026-12-08",
     "warnings": [],
     "targets": [
@@ -29,31 +29,31 @@
       "weight": 0.3
      }
     ],
-    "positions": [],
-    "orders": [
+    "positions": [
      {
-      "side": "매수",
-      "code": "418670",
-      "name": "TIGER 글로벌AI사이버보안",
-      "qty": 8651,
-      "ref": 22425.0,
-      "limit": 22645,
-      "bound": "상한",
-      "amount": 193998675.0,
-      "reason": "목표 비중 40%"
-     },
-     {
-      "side": "매수",
       "code": "069500",
       "name": "KODEX 200",
-      "qty": 1747,
-      "ref": 83250.0,
-      "limit": 84080,
-      "bound": "상한",
-      "amount": 145437750.0,
-      "reason": "목표 비중 30%"
+      "qty": 1779,
+      "avg": 80987.0,
+      "price": 83250.0,
+      "value": 148101750.0,
+      "weight": 0.29010483322594194,
+      "target": 0.3,
+      "pl_pct": 0.027942756244829337
+     },
+     {
+      "code": "418670",
+      "name": "TIGER 글로벌AI사이버보안",
+      "qty": 8354,
+      "avg": 21642.0,
+      "price": 22425.0,
+      "value": 187338450.0,
+      "weight": 0.36696250918072515,
+      "target": 0.4,
+      "pl_pct": 0.0361796506792349
      }
     ],
+    "orders": [],
     "rejected": 0,
     "exit_guide": [
      {
@@ -70,7 +70,7 @@
       "code": "418670",
       "name": "TIGER 글로벌AI사이버보안",
       "core": false,
-      "stop": null,
+      "stop": 19477.8,
       "trend": 15740.0,
       "rank": 1,
       "n": 17,
@@ -80,8 +80,8 @@
     "review_count": 14
    },
    "us": {
-    "total": 504046.18,
-    "cash": 22610.54,
+    "total": 481227.73,
+    "cash": 0.0,
     "data_date": "2026-12-08",
     "warnings": [],
     "targets": [
@@ -112,44 +112,44 @@
       "name": "First Trust NASDAQ Cybersecurity ETF",
       "qty": 860,
       "avg": 110.7,
-      "price": 109.0,
-      "value": 93740.0,
-      "weight": 0.18597502316156825,
+      "price": 108.76,
+      "value": 93533.6,
+      "weight": 0.19436452674911317,
       "target": 0.2,
-      "pl_pct": -0.015356820234869062
+      "pl_pct": -0.017524841915085743
      },
      {
       "code": "QQQ",
       "name": "Invesco QQQ Trust",
       "qty": 298,
       "avg": 644.02,
-      "price": 649.13,
-      "value": 193440.74,
-      "weight": 0.3837758278418061,
+      "price": 649.04,
+      "value": 193413.91999999998,
+      "weight": 0.40191765341535907,
       "target": 0.4,
-      "pl_pct": 0.007934536194528219
+      "pl_pct": 0.007794788981708711
      },
      {
       "code": "SOXX",
       "name": "iShares Semiconductor ETF",
       "qty": 1088,
       "avg": 130.36,
-      "price": 135.13,
-      "value": 147021.44,
-      "weight": 0.291682480363208,
+      "price": 135.15,
+      "value": 147043.2,
+      "weight": 0.3055584515048624,
       "target": 0.3,
-      "pl_pct": 0.03659097882786111
+      "pl_pct": 0.03674440012273705
      },
      {
       "code": "VOO",
       "name": "Vanguard S&P 500 ETF",
       "qty": 71,
       "avg": 665.3,
-      "price": 665.26,
-      "value": 47233.46,
-      "weight": 0.09370859630361647,
+      "price": 665.31,
+      "value": 47237.009999999995,
+      "weight": 0.0981593683306654,
       "target": 0.1,
-      "pl_pct": -6.012325266790963e-05
+      "pl_pct": 1.5030813167005164e-05
      }
     ],
     "orders": [],
@@ -167,12 +167,12 @@
     },
     {
      "date": "2026-12-08",
-     "kr_total": 500000000.0,
-     "kr_cash": 500000000.0,
+     "kr_total": 510511143.0,
+     "kr_cash": 175070943.0,
      "kodex200": 83250.0,
-     "us_total": 504046.18,
-     "us_cash": 22610.54,
-     "voo": 665.26
+     "us_total": 481227.73,
+     "us_cash": 0.0,
+     "voo": 665.31
     }
    ],
    "fills": [],
@@ -285,10 +285,10 @@
       "code": "QQQ",
       "name": "Invesco QQQ Trust",
       "qty": 298,
-      "ref": 649.13,
-      "limit": 652.37,
+      "ref": 649.04,
+      "limit": 652.28,
       "bound": "상한",
-      "amount": 193440.74,
+      "amount": 193413.91999999998,
       "reason": "목표 비중 40%"
      },
      {
@@ -296,21 +296,21 @@
       "code": "SOXX",
       "name": "iShares Semiconductor ETF",
       "qty": 1076,
-      "ref": 135.13,
-      "limit": 135.8,
+      "ref": 135.15,
+      "limit": 135.82,
       "bound": "상한",
-      "amount": 145399.88,
+      "amount": 145421.4,
       "reason": "목표 비중 30%"
      },
      {
       "side": "매수",
       "code": "CIBR",
       "name": "First Trust NASDAQ Cybersecurity ETF",
-      "qty": 889,
-      "ref": 109.0,
-      "limit": 109.54,
+      "qty": 891,
+      "ref": 108.76,
+      "limit": 109.3,
       "bound": "상한",
-      "amount": 96901.0,
+      "amount": 96905.16,
       "reason": "목표 비중 20%"
      },
      {
@@ -318,10 +318,10 @@
       "code": "VOO",
       "name": "Vanguard S&P 500 ETF",
       "qty": 72,
-      "ref": 665.26,
-      "limit": 668.58,
+      "ref": 665.31,
+      "limit": 668.63,
       "bound": "상한",
-      "amount": 47898.72,
+      "amount": 47902.31999999999,
       "reason": "목표 비중 10%"
      }
     ],
@@ -344,7 +344,7 @@
      "kodex200": 83250.0,
      "us_total": 500000.0,
      "us_cash": 500000.0,
-     "voo": 665.26
+     "voo": 665.31
     }
    ],
    "fills": [],
