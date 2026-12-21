@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "asof": "2026-12-21",
- "generated_at": "2026-12-21T17:19+09:00",
+ "generated_at": "2026-12-22T08:45+09:00",
  "round": {
   "id": 1,
   "start": "2026-12-07",
@@ -178,8 +178,8 @@
     "discretionary": []
    },
    "us": {
-    "total": 537815.88,
-    "cash": 22610.54,
+    "total": 534906.5,
+    "cash": 29532.32,
     "data_date": "2026-12-21",
     "warnings": [],
     "targets": [
@@ -211,48 +211,59 @@
     ],
     "positions": [
      {
+      "code": "ANTW",
+      "name": "Anthropic AI Lab Ecosystem ETF",
+      "qty": 430,
+      "avg": 22.77,
+      "price": 23.08,
+      "value": 9924.4,
+      "weight": 0.018553522905404962,
+      "target": 0.2,
+      "pl_pct": 0.013614404918752765
+     },
+     {
       "code": "CIBR",
       "name": "First Trust NASDAQ Cybersecurity ETF",
       "qty": 860,
       "avg": 110.7,
-      "price": 119.28,
-      "value": 102580.8,
-      "weight": 0.19073590761209952,
+      "price": 118.98,
+      "value": 102322.8,
+      "weight": 0.19129100132453056,
       "target": 0.15,
-      "pl_pct": 0.07750677506775072
+      "pl_pct": 0.0747967479674796
      },
      {
       "code": "QQQ",
       "name": "Invesco QQQ Trust",
-      "qty": 298,
-      "avg": 644.02,
-      "price": 680.85,
-      "value": 202893.30000000002,
-      "weight": 0.37725420082426725,
+      "qty": 306,
+      "avg": 644.84,
+      "price": 678.88,
+      "value": 207737.28,
+      "weight": 0.3883618538940918,
       "target": 0.4,
-      "pl_pct": 0.057187664979348574
+      "pl_pct": 0.052788288567706676
      },
      {
       "code": "SOXX",
       "name": "iShares Semiconductor ETF",
       "qty": 1088,
       "avg": 130.36,
-      "price": 148.98,
-      "value": 162090.24,
-      "weight": 0.3013861174943365,
+      "price": 146.88,
+      "value": 159805.44,
+      "weight": 0.2987539691516181,
       "target": 0.2,
-      "pl_pct": 0.14283522552930328
+      "pl_pct": 0.12672598956735182
      },
      {
       "code": "VOO",
       "name": "Vanguard S&P 500 ETF",
-      "qty": 71,
+      "qty": 38,
       "avg": 665.3,
-      "price": 671.0,
-      "value": 47641.0,
-      "weight": 0.0885823601936038,
+      "price": 673.27,
+      "value": 25584.26,
+      "weight": 0.04782940569987465,
       "target": 0.05,
-      "pl_pct": 0.008567563505185616
+      "pl_pct": 0.011979558094092901
      }
     ],
     "orders": [
@@ -260,55 +271,33 @@
       "side": "매도",
       "code": "CIBR",
       "name": "First Trust NASDAQ Cybersecurity ETF",
-      "qty": 204,
-      "ref": 119.28,
-      "limit": 118.69,
+      "qty": 206,
+      "ref": 118.98,
+      "limit": 118.39,
       "bound": "하한",
-      "amount": 24333.12,
+      "amount": 24509.88,
       "reason": "목표 비중 15%로 축소"
      },
      {
       "side": "매도",
       "code": "SOXX",
       "name": "iShares Semiconductor ETF",
-      "qty": 388,
-      "ref": 148.98,
-      "limit": 148.24,
+      "qty": 382,
+      "ref": 146.88,
+      "limit": 146.15,
       "bound": "하한",
-      "amount": 57804.24,
+      "amount": 56108.159999999996,
       "reason": "목표 비중 20%로 축소"
-     },
-     {
-      "side": "매도",
-      "code": "VOO",
-      "name": "Vanguard S&P 500 ETF",
-      "qty": 33,
-      "ref": 671.0,
-      "limit": 667.65,
-      "bound": "하한",
-      "amount": 22143.0,
-      "reason": "목표 비중 5%로 축소"
-     },
-     {
-      "side": "매수",
-      "code": "QQQ",
-      "name": "Invesco QQQ Trust",
-      "qty": 8,
-      "ref": 680.85,
-      "limit": 684.25,
-      "bound": "상한",
-      "amount": 5446.8,
-      "reason": "목표 비중 40%"
      },
      {
       "side": "매수",
       "code": "ANTW",
       "name": "Anthropic AI Lab Ecosystem ETF",
-      "qty": 4430,
-      "ref": 23.55,
-      "limit": 23.66,
+      "qty": 4058,
+      "ref": 23.08,
+      "limit": 23.19,
       "bound": "상한",
-      "amount": 104326.5,
+      "amount": 93658.64,
       "reason": "목표 비중 20%"
      }
     ],
@@ -398,8 +387,8 @@
     },
     {
      "date": "2026-12-18",
-     "kr_total": 509509023.0,
-     "kr_cash": 100146898.0,
+     "kr_total": 511738353.0,
+     "kr_cash": 177811248.0,
      "kodex200": 80075.0,
      "us_total": 521800.9,
      "us_cash": 22610.54,
@@ -410,9 +399,9 @@
      "kr_total": 527617908.0,
      "kr_cash": 100146898.0,
      "kodex200": 82410.0,
-     "us_total": 537815.88,
-     "us_cash": 22610.54,
-     "voo": 671.0
+     "us_total": 534906.5,
+     "us_cash": 29532.32,
+     "voo": 673.27
     }
    ],
    "fills": [
@@ -568,7 +557,7 @@
     "discretionary": []
    },
    "us": {
-    "total": 500992.7,
+    "total": 500989.13,
     "cash": 467969.27,
     "data_date": "2026-12-21",
     "warnings": [],
@@ -595,44 +584,44 @@
       "name": "ANTHROPIC AI LAB ECOSYSTEM",
       "qty": 1,
       "avg": 21.0,
-      "price": 23.55,
-      "value": 23.55,
-      "weight": 4.7006672951522046e-05,
+      "price": 23.08,
+      "value": 23.08,
+      "weight": 4.606886380948025e-05,
       "target": 0.0,
-      "pl_pct": 0.12142857142857144
+      "pl_pct": 0.09904761904761905
      },
      {
       "code": "CIBR",
       "name": "First Trust NASDAQ Cybersecurity ETF",
       "qty": 23,
       "avg": 109.94,
-      "price": 119.28,
-      "value": 2743.44,
-      "weight": 0.0054760079338481375,
+      "price": 118.98,
+      "value": 2736.54,
+      "weight": 0.005462274201438262,
       "target": 0.010309278350515464,
-      "pl_pct": 0.08495543023467356
+      "pl_pct": 0.0822266690922322
      },
      {
       "code": "QQQ",
       "name": "Invesco QQQ Trust",
       "qty": 23,
       "avg": 650.96,
-      "price": 680.88,
-      "value": 15660.24,
-      "weight": 0.03125841953385748,
+      "price": 678.88,
+      "value": 15614.24,
+      "weight": 0.031166823918914167,
       "target": 0.030927835051546393,
-      "pl_pct": 0.045962885584367674
+      "pl_pct": 0.04289050018434315
      },
      {
       "code": "SPY",
       "name": "SPDR S&P 500 ETF Trust",
       "qty": 20,
       "avg": 721.45,
-      "price": 729.81,
-      "value": 14596.199999999999,
-      "weight": 0.029134556252017243,
+      "price": 732.3,
+      "value": 14646.0,
+      "weight": 0.029234167216362558,
       "target": 0.061855670103092786,
-      "pl_pct": 0.011587774620555713
+      "pl_pct": 0.015039157252754842
      }
     ],
     "orders": [
@@ -641,10 +630,10 @@
       "code": "ANTW",
       "name": "ANTHROPIC AI LAB ECOSYSTEM",
       "qty": 1,
-      "ref": 23.55,
-      "limit": 23.44,
+      "ref": 23.08,
+      "limit": 22.97,
       "bound": "하한",
-      "amount": 23.55,
+      "amount": 23.08,
       "reason": "목표 비중 0, 전량 매도"
      },
      {
@@ -652,10 +641,10 @@
       "code": "SPY",
       "name": "SPDR S&P 500 ETF Trust",
       "qty": 21,
-      "ref": 729.81,
-      "limit": 733.45,
+      "ref": 732.3,
+      "limit": 735.96,
       "bound": "상한",
-      "amount": 15326.009999999998,
+      "amount": 15378.3,
       "reason": "목표 비중 6%"
      }
     ],
@@ -757,9 +746,9 @@
      "kr_total": 503467260.0,
      "kr_cash": 450113470.0,
      "kodex200": 82410.0,
-     "us_total": 500992.7,
+     "us_total": 500989.13,
      "us_cash": 467969.27,
-     "voo": 671.0
+     "voo": 673.27
     }
    ],
    "fills": [],
