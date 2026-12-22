@@ -171,6 +171,32 @@
       "reason": "",
       "fit": null,
       "auto_fit": "계획 매매"
+     },
+     {
+      "id": "us:2026-12-22:ANTW:BUY:2200:22.2739",
+      "date": "2026-12-22",
+      "market": "us",
+      "side": "BUY",
+      "code": "ANTW",
+      "name": "ANTHROPIC AI LAB ECOSYSTEM",
+      "qty": 2200,
+      "price": 22.2739,
+      "reason": "",
+      "fit": null,
+      "auto_fit": "계획 매매"
+     },
+     {
+      "id": "us:2026-12-22:CIBR:BUY:400:116.638",
+      "date": "2026-12-22",
+      "market": "us",
+      "side": "BUY",
+      "code": "CIBR",
+      "name": "FIRST TRUST NASDAQ CYBERSECURITY",
+      "qty": 400,
+      "price": 116.6378,
+      "reason": "",
+      "fit": null,
+      "auto_fit": "계획 매매"
      }
     ],
     "kr": {
@@ -233,53 +259,53 @@
     },
     "us": {
      "asof": "2026-12-22",
-     "total": 500712.26,
-     "cash": 467969.27,
+     "total": 501045.69,
+     "cash": 372072.62,
      "prev_total": 500138.055,
      "positions": [
       {
        "code": "ANTW",
        "name": "ANTHROPIC AI LAB ECOSYSTEM",
-       "qty": 1,
-       "avg": 21.0,
+       "qty": 2201,
+       "avg": 22.27,
        "price": 22.39,
-       "value": 22.39,
-       "weight": 4.471630073527658e-05,
-       "pl_pct": 0.06619047619047613
+       "value": 49280.39,
+       "weight": 0.09835508214829669,
+       "pl_pct": 0.005388414907947947
       },
       {
        "code": "CIBR",
        "name": "First Trust NASDAQ Cybersecurity ETF",
-       "qty": 23,
-       "avg": 109.94,
-       "price": 117.38,
-       "value": 2699.74,
-       "weight": 0.005391799274098061,
-       "pl_pct": 0.06767327633254494
+       "qty": 423,
+       "avg": 116.27,
+       "price": 117.39,
+       "value": 49655.97,
+       "weight": 0.09910467446591548,
+       "pl_pct": 0.009632751354605729
       },
       {
        "code": "QQQ",
        "name": "Invesco QQQ Trust",
        "qty": 23,
        "avg": 650.96,
-       "price": 671.02,
-       "value": 15433.46,
-       "weight": 0.030823012002941567,
-       "pl_pct": 0.030816025562246496
+       "price": 671.37,
+       "value": 15441.51,
+       "weight": 0.030818566666045964,
+       "pl_pct": 0.03135369300725088
       },
       {
        "code": "SPY",
        "name": "SPDR S&P 500 ETF Trust",
        "qty": 20,
        "avg": 721.45,
-       "price": 729.37,
-       "value": 14587.4,
-       "weight": 0.029133299032861708,
-       "pl_pct": 0.01097789174578967
+       "price": 729.76,
+       "value": 14595.2,
+       "weight": 0.029129479189812013,
+       "pl_pct": 0.011518469748423188
       }
      ]
     },
-    "updated_at": "2026-12-23T08:07+09:00"
+    "updated_at": "2026-12-23T08:13+09:00"
    }
   },
   {
