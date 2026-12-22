@@ -112,7 +112,7 @@
   },
   {
    "date": "2026-12-21",
-   "summary": "매매 없음, 코스피 +2.72%",
+   "summary": "매수 3건, 매도 2건, 코스피 +2.72%",
    "total": [
     {
      "label": "국내",
@@ -168,13 +168,69 @@
      "테마 ETF 중 강세 양자컴퓨팅 +14.58%, 약세 화장품 -1.18%"
     ]
    },
-   "trades": [],
+   "trades": [
+    {
+     "id": "kr:2026-12-21:418670:SELL:540:24315",
+     "market": "kr",
+     "side": "SELL",
+     "code": "418670",
+     "name": "TIGER 글로벌AI사이버보안",
+     "price": 24315.0,
+     "qty": 540,
+     "reason": "",
+     "stop": null
+    },
+    {
+     "id": "kr:2026-12-21:244580:BUY:9361:8306",
+     "market": "kr",
+     "side": "BUY",
+     "code": "244580",
+     "name": "KODEX 바이오",
+     "price": 8306.0,
+     "qty": 9361,
+     "reason": "",
+     "stop": 7475.0
+    },
+    {
+     "id": "kr:2026-12-21:0148J0:BUY:5308:10000",
+     "market": "kr",
+     "side": "BUY",
+     "code": "0148J0",
+     "name": "TIGER 코리아휴머노이드로봇산업",
+     "price": 10000.0,
+     "qty": 5308,
+     "reason": "",
+     "stop": 9000.0
+    },
+    {
+     "id": "kr:2026-12-21:069500:SELL:1140:80605",
+     "market": "kr",
+     "side": "SELL",
+     "code": "069500",
+     "name": "KODEX 200",
+     "price": 80605.0,
+     "qty": 1140,
+     "reason": "",
+     "stop": null
+    },
+    {
+     "id": "kr:2026-12-21:229200:BUY:4264:12150",
+     "market": "kr",
+     "side": "BUY",
+     "code": "229200",
+     "name": "KODEX 코스닥150",
+     "price": 12150.0,
+     "qty": 4264,
+     "reason": "",
+     "stop": 10935.0
+    }
+   ],
    "hidden": [],
    "review": [],
    "lessons": [],
    "tags": [],
    "auto": {
-    "summary": "매매 없음, 코스피 +2.72%",
+    "summary": "매수 3건, 매도 2건, 코스피 +2.72%",
     "us_notes": [
      "해외 목표 종목 간밤: VOO +0.05%, QQQ +0.50%, SOXX -0.03%, CIBR +2.91%"
     ],
@@ -185,7 +241,7 @@
    },
    "by": "bot",
    "edited_at": null,
-   "updated_at": "2026-12-21T16:21:55+09:00"
+   "updated_at": "2026-12-22T17:00:31+09:00"
   },
   {
    "date": "2026-12-18",
