@@ -22,6 +22,83 @@
  ],
  "days": [
   {
+   "date": "2026-12-23",
+   "summary": "매매 없음, 코스피 +0.97%",
+   "total": [
+    {
+     "label": "국내",
+     "pct": -0.58
+    },
+    {
+     "label": "해외",
+     "pct": -0.07
+    }
+   ],
+   "us": {
+    "chips": [
+     {
+      "label": "나스닥(QQQ)",
+      "value": 668.77,
+      "pct": -0.06
+     },
+     {
+      "label": "S&P500(SPY)",
+      "value": 728.6,
+      "pct": -0.01
+     },
+     {
+      "label": "다우(DIA)",
+      "value": 497.51,
+      "pct": 0.08
+     }
+    ],
+    "notes": [
+     "해외 목표 종목 간밤: VOO -0.01%, QQQ -0.06%, SOXX -0.41%, CIBR -0.18%"
+    ]
+   },
+   "kr": {
+    "chips": [
+     {
+      "label": "코스피",
+      "value": 5223.44,
+      "pct": 0.97
+     },
+     {
+      "label": "코스닥",
+      "value": 740.53,
+      "pct": -0.5
+     },
+     {
+      "label": "달러선물(ETF)",
+      "value": null,
+      "pct": -0.11
+     }
+    ],
+    "notes": [
+     "코스피 +0.97%, 코스닥 -0.50%(2일 연속 하락)",
+     "테마 ETF 중 강세 지주(저PBR) +2.58%, 약세 양자컴퓨팅 -4.66%"
+    ]
+   },
+   "trades": [],
+   "hidden": [],
+   "review": [],
+   "lessons": [],
+   "tags": [],
+   "auto": {
+    "summary": "매매 없음, 코스피 +0.97%",
+    "us_notes": [
+     "해외 목표 종목 간밤: VOO -0.01%, QQQ -0.06%, SOXX -0.41%, CIBR -0.18%"
+    ],
+    "kr_notes": [
+     "코스피 +0.97%, 코스닥 -0.50%(2일 연속 하락)",
+     "테마 ETF 중 강세 지주(저PBR) +2.58%, 약세 양자컴퓨팅 -4.66%"
+    ]
+   },
+   "by": "bot",
+   "edited_at": null,
+   "updated_at": "2026-12-23T16:21:58+09:00"
+  },
+  {
    "date": "2026-12-22",
    "summary": "매도 1건, 코스피 -2.21%",
    "total": [
@@ -90,6 +167,50 @@
      "qty": 311,
      "reason": "",
      "stop": null
+    },
+    {
+     "id": "us:2026-12-22:SOXX:SELL:372:138.946",
+     "market": "us",
+     "side": "SELL",
+     "code": "SOXX",
+     "name": "ISHARES SEMICONDUCTOR",
+     "price": 138.9456,
+     "qty": 372,
+     "reason": "",
+     "stop": null
+    },
+    {
+     "id": "us:2026-12-22:CIBR:SELL:205:116.6",
+     "market": "us",
+     "side": "SELL",
+     "code": "CIBR",
+     "name": "FIRST TRUST NASDAQ CYBERSECURITY",
+     "price": 116.6,
+     "qty": 205,
+     "reason": "",
+     "stop": null
+    },
+    {
+     "id": "us:2026-12-22:ANTW:BUY:2944:22.2756",
+     "market": "us",
+     "side": "BUY",
+     "code": "ANTW",
+     "name": "ANTHROPIC AI LAB ECOSYSTEM",
+     "price": 22.2756,
+     "qty": 2944,
+     "reason": "",
+     "stop": null
+    },
+    {
+     "id": "us:2026-12-22:ANTW:BUY:1000:22.2581",
+     "market": "us",
+     "side": "BUY",
+     "code": "ANTW",
+     "name": "ANTHROPIC AI LAB ECOSYSTEM",
+     "price": 22.2581,
+     "qty": 1000,
+     "reason": "",
+     "stop": null
     }
    ],
    "hidden": [],
@@ -108,7 +229,7 @@
    },
    "by": "bot",
    "edited_at": null,
-   "updated_at": "2026-12-22T16:22:21+09:00"
+   "updated_at": "2026-12-23T16:21:58+09:00"
   },
   {
    "date": "2026-12-21",
