@@ -323,6 +323,83 @@
  ],
  "days": [
   {
+   "date": "2026-12-23",
+   "summary": "매매 없음, 코스피 +0.97%",
+   "total": [
+    {
+     "label": "국내",
+     "pct": -0.48
+    },
+    {
+     "label": "해외",
+     "pct": 0.09
+    }
+   ],
+   "us": {
+    "chips": [
+     {
+      "label": "나스닥(QQQ)",
+      "value": 668.82,
+      "pct": -0.06
+     },
+     {
+      "label": "S&P500(SPY)",
+      "value": 728.65,
+      "pct": -0.01
+     },
+     {
+      "label": "다우(DIA)",
+      "value": 497.51,
+      "pct": 0.08
+     }
+    ],
+    "notes": [
+     "해외 목표 종목 간밤: VOO +0.00%, QQQ -0.06%, SOXX -0.37%, CIBR -0.18%"
+    ]
+   },
+   "kr": {
+    "chips": [
+     {
+      "label": "코스피",
+      "value": 5223.44,
+      "pct": 0.97
+     },
+     {
+      "label": "코스닥",
+      "value": 740.53,
+      "pct": -0.5
+     },
+     {
+      "label": "달러선물(ETF)",
+      "value": null,
+      "pct": -0.11
+     }
+    ],
+    "notes": [
+     "코스피 +0.97%, 코스닥 -0.50%(2일 연속 하락)",
+     "테마 ETF 중 강세 지주(저PBR) +2.58%, 약세 양자컴퓨팅 -4.66%"
+    ]
+   },
+   "trades": [],
+   "hidden": [],
+   "review": [],
+   "lessons": [],
+   "tags": [],
+   "auto": {
+    "summary": "매매 없음, 코스피 +0.97%",
+    "us_notes": [
+     "해외 목표 종목 간밤: VOO +0.00%, QQQ -0.06%, SOXX -0.37%, CIBR -0.18%"
+    ],
+    "kr_notes": [
+     "코스피 +0.97%, 코스닥 -0.50%(2일 연속 하락)",
+     "테마 ETF 중 강세 지주(저PBR) +2.58%, 약세 양자컴퓨팅 -4.66%"
+    ]
+   },
+   "by": "bot",
+   "edited_at": null,
+   "updated_at": "2026-12-23T16:22:29+09:00"
+  },
+  {
    "date": "2026-12-22",
    "summary": "매매 없음, 코스피 -2.21%",
    "total": [
@@ -380,7 +457,85 @@
      "테마 ETF 중 강세 방산 +3.00%, 약세 국내 반도체 -5.43%"
     ]
    },
-   "trades": [],
+   "trades": [
+    {
+     "id": "kr:2026-12-22:0271B0:BUY:1852:13498",
+     "market": "kr",
+     "side": "BUY",
+     "code": "0271B0",
+     "name": "TIGER 글로벌LLM액티브",
+     "price": 13498.0,
+     "qty": 1852,
+     "reason": "",
+     "stop": 12148.0
+    },
+    {
+     "id": "kr:2026-12-22:0168K0:BUY:354:5780",
+     "market": "kr",
+     "side": "BUY",
+     "code": "0168K0",
+     "name": "TIGER 기술이전바이오액티브",
+     "price": 5780.0,
+     "qty": 354,
+     "reason": "",
+     "stop": 5202.0
+    },
+    {
+     "id": "kr:2026-12-22:418670:BUY:821:24375",
+     "market": "kr",
+     "side": "BUY",
+     "code": "418670",
+     "name": "TIGER 글로벌AI사이버보안",
+     "price": 24375.0,
+     "qty": 821,
+     "reason": "",
+     "stop": 21938.0
+    },
+    {
+     "id": "kr:2026-12-22:0168K0:BUY:4326:5770",
+     "market": "kr",
+     "side": "BUY",
+     "code": "0168K0",
+     "name": "TIGER 기술이전바이오액티브",
+     "price": 5770.0,
+     "qty": 4326,
+     "reason": "",
+     "stop": 5193.0
+    },
+    {
+     "id": "kr:2026-12-22:0271B0:BUY:1813:13511",
+     "market": "kr",
+     "side": "BUY",
+     "code": "0271B0",
+     "name": "TIGER 글로벌LLM액티브",
+     "price": 13511.0,
+     "qty": 1813,
+     "reason": "",
+     "stop": 12160.0
+    },
+    {
+     "id": "us:2026-12-22:ANTW:BUY:2200:22.2739",
+     "market": "us",
+     "side": "BUY",
+     "code": "ANTW",
+     "name": "ANTHROPIC AI LAB ECOSYSTEM",
+     "price": 22.2739,
+     "qty": 2200,
+     "reason": "",
+     "stop": null
+    },
+    {
+     "id": "us:2026-12-22:CIBR:BUY:400:116.638",
+     "market": "us",
+     "side": "BUY",
+     "code": "CIBR",
+     "name": "FIRST TRUST NASDAQ CYBERSECURITY",
+     "price": 116.6378,
+     "qty": 400,
+     "reason": "",
+     "stop": null
+    }
+   ],
    "hidden": [],
    "review": [],
    "lessons": [],
@@ -397,7 +552,7 @@
    },
    "by": "bot",
    "edited_at": null,
-   "updated_at": "2026-12-22T16:22:52+09:00"
+   "updated_at": "2026-12-23T16:22:29+09:00"
   },
   {
    "date": "2026-12-21",
