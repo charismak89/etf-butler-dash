@@ -14,12 +14,12 @@
     "note": "",
     "kr": {
      "asof": "2026-12-22",
-     "total": 503023551.0,
+     "total": 503023551,
      "rows": [
       {
        "code": "0271B0",
        "name": "TIGER 글로벌LLM액티브",
-       "cur": 0.0,
+       "cur": 0,
        "target": 0.2,
        "proposed": 0.2,
        "why": ""
@@ -35,7 +35,7 @@
       {
        "code": "0168K0",
        "name": "TIGER 기술이전바이오액티브",
-       "cur": 0.0,
+       "cur": 0,
        "target": 0.1,
        "proposed": 0.1,
        "why": ""
@@ -43,7 +43,7 @@
       {
        "code": "0148J0",
        "name": "TIGER 코리아휴머노이드로봇산업",
-       "cur": 0.0,
+       "cur": 0,
        "target": 0.1,
        "proposed": 0.1,
        "why": ""
@@ -52,16 +52,16 @@
        "code": "069500",
        "name": "KODEX 200",
        "cur": 0.018963,
-       "target": 0.0,
-       "proposed": 0.0,
+       "target": 0,
+       "proposed": 0,
        "why": ""
       },
       {
        "code": "133690",
        "name": "TIGER 미국나스닥100",
        "cur": 0.020915,
-       "target": 0.0,
-       "proposed": 0.0,
+       "target": 0,
+       "proposed": 0,
        "why": ""
       }
      ]
@@ -73,7 +73,7 @@
       {
        "code": "ANTW",
        "name": "Anthropic AI Lab Ecosystem ETF",
-       "cur": 4.6e-05,
+       "cur": 0.000046,
        "target": 0.2,
        "proposed": 0.2,
        "why": ""
@@ -115,8 +115,8 @@
       "code": "0271B0",
       "name": "TIGER 글로벌LLM액티브",
       "qty": 1852,
-      "price": 13498.0,
-      "reason": "",
+      "price": 13498,
+      "reason": "계획대로 매수 집행",
       "fit": null,
       "auto_fit": "계획 매매"
      },
@@ -128,8 +128,8 @@
       "code": "0168K0",
       "name": "TIGER 기술이전바이오액티브",
       "qty": 354,
-      "price": 5780.0,
-      "reason": "",
+      "price": 5780,
+      "reason": "계획대로 매수 집행",
       "fit": null,
       "auto_fit": "계획 매매"
      },
@@ -141,8 +141,8 @@
       "code": "418670",
       "name": "TIGER 글로벌AI사이버보안",
       "qty": 821,
-      "price": 24375.0,
-      "reason": "",
+      "price": 24375,
+      "reason": "계획대로 매수 집행",
       "fit": null,
       "auto_fit": "계획 매매"
      },
@@ -154,8 +154,8 @@
       "code": "0168K0",
       "name": "TIGER 기술이전바이오액티브",
       "qty": 4326,
-      "price": 5770.0,
-      "reason": "",
+      "price": 5770,
+      "reason": "계획대로 매수 집행",
       "fit": null,
       "auto_fit": "계획 매매"
      },
@@ -167,8 +167,8 @@
       "code": "0271B0",
       "name": "TIGER 글로벌LLM액티브",
       "qty": 1813,
-      "price": 13511.0,
-      "reason": "",
+      "price": 13511,
+      "reason": "계획대로 매수 집행",
       "fit": null,
       "auto_fit": "계획 매매"
      },
@@ -180,8 +180,8 @@
       "code": "0168K0",
       "name": "TIGER 기술이전바이오액티브",
       "qty": 2090,
-      "price": 5744.0,
-      "reason": "",
+      "price": 5744,
+      "reason": "하락에서 비중 채움",
       "fit": null,
       "auto_fit": "계획 매매"
      },
@@ -193,8 +193,8 @@
       "code": "0271B0",
       "name": "TIGER 글로벌LLM액티브",
       "qty": 2000,
-      "price": 13065.0,
-      "reason": "",
+      "price": 13065,
+      "reason": "하락에서 비중 채움",
       "fit": null,
       "auto_fit": "계획 매매"
      },
@@ -206,8 +206,8 @@
       "code": "0168K0",
       "name": "TIGER 기술이전바이오액티브",
       "qty": 2000,
-      "price": 5708.0,
-      "reason": "",
+      "price": 5708,
+      "reason": "하락에서 비중 채움",
       "fit": null,
       "auto_fit": "계획 매매"
      },
@@ -219,8 +219,8 @@
       "code": "0271B0",
       "name": "TIGER 글로벌LLM액티브",
       "qty": 2000,
-      "price": 13035.0,
-      "reason": "",
+      "price": 13035,
+      "reason": "하락에서 비중 채움",
       "fit": null,
       "auto_fit": "계획 매매"
      },
@@ -233,7 +233,7 @@
       "name": "ANTHROPIC AI LAB ECOSYSTEM",
       "qty": 2200,
       "price": 22.2739,
-      "reason": "",
+      "reason": "계획대로 매수 집행",
       "fit": null,
       "auto_fit": "계획 매매"
      },
@@ -246,24 +246,24 @@
       "name": "FIRST TRUST NASDAQ CYBERSECURITY",
       "qty": 400,
       "price": 116.6378,
-      "reason": "",
+      "reason": "계획대로 매수 집행",
       "fit": null,
       "auto_fit": "계획 매매"
      }
     ],
     "kr": {
      "asof": "2026-12-24",
-     "total": 505437447.0,
-     "cash": 277956797.0,
-     "prev_total": 500643195.0,
+     "total": 505437447,
+     "cash": 277956797,
+     "prev_total": 500643195,
      "positions": [
       {
        "code": "0168K0",
        "name": "TIGER 기술이전바이오액티브",
        "qty": 8770,
-       "avg": 5749.0,
-       "price": 5605.0,
-       "value": 49155850.0,
+       "avg": 5749,
+       "price": 5605,
+       "value": 49155850,
        "weight": 0.09725407227296319,
        "pl_pct": -0.025047834405983682
       },
@@ -271,9 +271,9 @@
        "code": "0271B0",
        "name": "TIGER 글로벌LLM액티브",
        "qty": 7665,
-       "avg": 13267.0,
-       "price": 13670.0,
-       "value": 104780550.0,
+       "avg": 13267,
+       "price": 13670,
+       "value": 104780550,
        "weight": 0.20730666202498446,
        "pl_pct": 0.03037612120298494
       },
@@ -281,9 +281,9 @@
        "code": "069500",
        "name": "KODEX 200",
        "qty": 119,
-       "avg": 83972.0,
-       "price": 81495.0,
-       "value": 9697905.0,
+       "avg": 83972,
+       "price": 81495,
+       "value": 9697905,
        "weight": 0.019187151758464784,
        "pl_pct": -0.02949792788072214
       },
@@ -291,9 +291,9 @@
        "code": "133690",
        "name": "TIGER 미국나스닥100",
        "qty": 64,
-       "avg": 155100.0,
-       "price": 164770.0,
-       "value": 10545280.0,
+       "avg": 155100,
+       "price": 164770,
+       "value": 10545280,
        "weight": 0.020863669802447384,
        "pl_pct": 0.06234687298517083
       },
@@ -301,9 +301,9 @@
        "code": "418670",
        "name": "TIGER 글로벌AI사이버보안",
        "qty": 2161,
-       "avg": 23124.0,
-       "price": 24665.0,
-       "value": 53301065.0,
+       "avg": 23124,
+       "price": 24665,
+       "value": 53301065,
        "weight": 0.10545531463164422,
        "pl_pct": 0.06664071959868534
       }
@@ -380,7 +380,7 @@
    "total": [
     {
      "label": "국내",
-     "pct": 1.0
+     "pct": 1
     },
     {
      "label": "해외",
@@ -516,10 +516,10 @@
      "side": "BUY",
      "code": "0168K0",
      "name": "TIGER 기술이전바이오액티브",
-     "price": 5744.0,
+     "price": 5744,
      "qty": 2090,
      "reason": "",
-     "stop": 5170.0
+     "stop": 5170
     },
     {
      "id": "kr:2026-12-23:0271B0:BUY:2000:13065",
@@ -527,10 +527,10 @@
      "side": "BUY",
      "code": "0271B0",
      "name": "TIGER 글로벌LLM액티브",
-     "price": 13065.0,
+     "price": 13065,
      "qty": 2000,
      "reason": "",
-     "stop": 11758.0
+     "stop": 11758
     },
     {
      "id": "kr:2026-12-23:0168K0:BUY:2000:5708",
@@ -538,10 +538,10 @@
      "side": "BUY",
      "code": "0168K0",
      "name": "TIGER 기술이전바이오액티브",
-     "price": 5708.0,
+     "price": 5708,
      "qty": 2000,
      "reason": "",
-     "stop": 5137.0
+     "stop": 5137
     },
     {
      "id": "kr:2026-12-23:0271B0:BUY:2000:13035",
@@ -549,10 +549,10 @@
      "side": "BUY",
      "code": "0271B0",
      "name": "TIGER 글로벌LLM액티브",
-     "price": 13035.0,
+     "price": 13035,
      "qty": 2000,
      "reason": "",
-     "stop": 11732.0
+     "stop": 11732
     }
    ],
    "hidden": [],
@@ -638,10 +638,10 @@
      "side": "BUY",
      "code": "0271B0",
      "name": "TIGER 글로벌LLM액티브",
-     "price": 13498.0,
+     "price": 13498,
      "qty": 1852,
      "reason": "",
-     "stop": 12148.0
+     "stop": 12148
     },
     {
      "id": "kr:2026-12-22:0168K0:BUY:354:5780",
@@ -649,10 +649,10 @@
      "side": "BUY",
      "code": "0168K0",
      "name": "TIGER 기술이전바이오액티브",
-     "price": 5780.0,
+     "price": 5780,
      "qty": 354,
      "reason": "",
-     "stop": 5202.0
+     "stop": 5202
     },
     {
      "id": "kr:2026-12-22:418670:BUY:821:24375",
@@ -660,10 +660,10 @@
      "side": "BUY",
      "code": "418670",
      "name": "TIGER 글로벌AI사이버보안",
-     "price": 24375.0,
+     "price": 24375,
      "qty": 821,
      "reason": "",
-     "stop": 21938.0
+     "stop": 21938
     },
     {
      "id": "kr:2026-12-22:0168K0:BUY:4326:5770",
@@ -671,10 +671,10 @@
      "side": "BUY",
      "code": "0168K0",
      "name": "TIGER 기술이전바이오액티브",
-     "price": 5770.0,
+     "price": 5770,
      "qty": 4326,
      "reason": "",
-     "stop": 5193.0
+     "stop": 5193
     },
     {
      "id": "kr:2026-12-22:0271B0:BUY:1813:13511",
@@ -682,10 +682,10 @@
      "side": "BUY",
      "code": "0271B0",
      "name": "TIGER 글로벌LLM액티브",
-     "price": 13511.0,
+     "price": 13511,
      "qty": 1813,
      "reason": "",
-     "stop": 12160.0
+     "stop": 12160
     },
     {
      "id": "us:2026-12-22:ANTW:BUY:2200:22.2739",
