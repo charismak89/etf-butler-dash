@@ -107,7 +107,55 @@
    },
    "book": {
     "trades": [],
-    "updated_at": "2026-12-28T08:06+09:00"
+    "updated_at": "2026-12-28T12:35+09:00",
+    "us": {
+     "asof": "2026-12-28",
+     "total": 502923.26,
+     "cash": 372072.62,
+     "prev_total": 504379.95,
+     "positions": [
+      {
+       "code": "ANTW",
+       "name": "ANTHROPIC AI LAB ECOSYSTEM",
+       "qty": 2201,
+       "avg": 22.27,
+       "price": 22.81,
+       "value": 50204.81,
+       "weight": 0.09982598537995638,
+       "pl_pct": 0.02424786708576554
+      },
+      {
+       "code": "CIBR",
+       "name": "First Trust NASDAQ Cybersecurity ETF",
+       "qty": 423,
+       "avg": 116.27,
+       "price": 119.0,
+       "value": 50337.0,
+       "weight": 0.10008882866145423,
+       "pl_pct": 0.023479831426851394
+      },
+      {
+       "code": "QQQ",
+       "name": "Invesco QQQ Trust",
+       "qty": 23,
+       "avg": 650.96,
+       "price": 676.41,
+       "value": 15557.429999999998,
+       "weight": 0.030934003728521123,
+       "pl_pct": 0.03909610421531262
+      },
+      {
+       "code": "SPY",
+       "name": "SPDR S&P 500 ETF Trust",
+       "qty": 20,
+       "avg": 721.45,
+       "price": 737.57,
+       "value": 14751.400000000001,
+       "weight": 0.02933131388673493,
+       "pl_pct": 0.02234389077552157
+      }
+     ]
+    }
    }
   },
   {
