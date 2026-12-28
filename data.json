@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "asof": "2026-12-28",
- "generated_at": "2026-12-28T16:24+09:00",
+ "generated_at": "2026-12-28T20:25+09:00",
  "round": {
   "id": 1,
   "start": "2026-12-07",
@@ -17,10 +17,7 @@
     "total": 523628425.673,
     "cash": 107727940.67300001,
     "data_date": "2026-12-28",
-    "warnings": [
-     "구성종목 조회 실패 0148J0: JSONDecodeError",
-     "구성종목 조회 실패 069500: JSONDecodeError"
-    ],
+    "warnings": [],
     "targets": [
      {
       "code": "418670",
@@ -170,7 +167,7 @@
     "discretionary": []
    },
    "us": {
-    "total": 525461.6799999999,
+    "total": 526017.1,
     "cash": 16876.52,
     "data_date": "2026-12-28",
     "warnings": [],
@@ -207,55 +204,55 @@
       "name": "Anthropic AI Lab Ecosystem ETF",
       "qty": 4374,
       "avg": 22.32,
-      "price": 23.22,
-      "value": 101564.28,
-      "weight": 0.193285797738857,
+      "price": 22.97,
+      "value": 100470.78,
+      "weight": 0.19100287804331836,
       "target": 0.2,
-      "pl_pct": 0.040322580645161255
+      "pl_pct": 0.029121863799283165
      },
      {
       "code": "CIBR",
       "name": "First Trust NASDAQ Cybersecurity ETF",
       "qty": 655,
       "avg": 110.7,
-      "price": 117.44,
-      "value": 76923.2,
-      "weight": 0.14639164553350495,
+      "price": 118.24,
+      "value": 77447.2,
+      "weight": 0.14723323633395188,
       "target": 0.15,
-      "pl_pct": 0.0608852755194218
+      "pl_pct": 0.0681120144534777
      },
      {
       "code": "QQQ",
       "name": "Invesco QQQ Trust",
       "qty": 306,
       "avg": 644.84,
-      "price": 672.91,
-      "value": 205910.46,
-      "weight": 0.3918657969502172,
+      "price": 674.09,
+      "value": 206271.54,
+      "weight": 0.39213846850225975,
       "target": 0.4,
-      "pl_pct": 0.043530178028658106
+      "pl_pct": 0.045360089324483654
      },
      {
       "code": "SOXX",
       "name": "iShares Semiconductor ETF",
       "qty": 716,
       "avg": 130.36,
-      "price": 137.53,
-      "value": 98471.48,
-      "weight": 0.18739992609927333,
+      "price": 138.6,
+      "value": 99237.59999999999,
+      "weight": 0.18865850558850653,
       "target": 0.2,
-      "pl_pct": 0.05500153421294862
+      "pl_pct": 0.06320957348880007
      },
      {
       "code": "VOO",
       "name": "Vanguard S&P 500 ETF",
       "qty": 38,
       "avg": 665.3,
-      "price": 676.73,
-      "value": 25715.74,
-      "weight": 0.04893932512833287,
+      "price": 676.67,
+      "value": 25713.46,
+      "weight": 0.04888331577053293,
       "target": 0.05,
-      "pl_pct": 0.017180219449872247
+      "pl_pct": 0.017090034570870216
      }
     ],
     "orders": [],
@@ -393,9 +390,9 @@
      "kr_total": 523628425.673,
      "kr_cash": 107727940.67300001,
      "kodex200": 79630.0,
-     "us_total": 525461.6799999999,
+     "us_total": 526017.1,
      "us_cash": 16876.52,
-     "voo": 676.73
+     "voo": 676.67
     }
    ],
    "fills": [
@@ -464,8 +461,8 @@
    "name": "경옥",
    "weekly": true,
    "kr": {
-    "total": 505076287.0,
-    "cash": 277956797.0,
+    "total": 505205632.0,
+    "cash": 247907162.0,
     "data_date": "2026-12-28",
     "warnings": [],
     "targets": [
@@ -492,13 +489,24 @@
     ],
     "positions": [
      {
+      "code": "0148J0",
+      "name": "TIGER 코리아휴머노이드로봇산업",
+      "qty": 5050,
+      "avg": 9910.0,
+      "price": 9935.0,
+      "value": 50171750.0,
+      "weight": 0.09930956193299127,
+      "target": 0.10309278350515465,
+      "pl_pct": 0.0025227043390514403
+     },
+     {
       "code": "0168K0",
       "name": "TIGER 기술이전바이오액티브",
       "qty": 8770,
       "avg": 5749.0,
       "price": 5785.0,
       "value": 50734450.0,
-      "weight": 0.10044908324908154,
+      "weight": 0.10042336582661057,
       "target": 0.10309278350515465,
       "pl_pct": 0.0062619586014958095
      },
@@ -509,31 +517,9 @@
       "avg": 13267.0,
       "price": 13420.0,
       "value": 102864300.0,
-      "weight": 0.20366091746453344,
+      "weight": 0.20360877528776242,
       "target": 0.2061855670103093,
       "pl_pct": 0.01153237355845338
-     },
-     {
-      "code": "069500",
-      "name": "KODEX 200",
-      "qty": 119,
-      "avg": 83972.0,
-      "price": 79630.0,
-      "value": 9475970.0,
-      "weight": 0.018761462859965945,
-      "target": 0.0,
-      "pl_pct": -0.05170771209450764
-     },
-     {
-      "code": "133690",
-      "name": "TIGER 미국나스닥100",
-      "qty": 64,
-      "avg": 155100.0,
-      "price": 164325.0,
-      "value": 10516800.0,
-      "weight": 0.02082220106286637,
-      "target": 0.0,
-      "pl_pct": 0.05947775628626695
      },
      {
       "code": "418670",
@@ -542,53 +528,19 @@
       "avg": 23124.0,
       "price": 24770.0,
       "value": 53527970.0,
-      "weight": 0.10597997050691077,
+      "weight": 0.10595283704200668,
       "target": 0.10309278350515465,
       "pl_pct": 0.07118145649541607
      }
     ],
-    "orders": [
-     {
-      "side": "매도",
-      "code": "069500",
-      "name": "KODEX 200",
-      "qty": 119,
-      "ref": 79630.0,
-      "limit": 78835,
-      "bound": "하한",
-      "amount": 9475970.0,
-      "reason": "목표 비중 0, 전량 매도"
-     },
-     {
-      "side": "매도",
-      "code": "133690",
-      "name": "TIGER 미국나스닥100",
-      "qty": 64,
-      "ref": 164325.0,
-      "limit": 162685,
-      "bound": "하한",
-      "amount": 10516800.0,
-      "reason": "목표 비중 0, 전량 매도"
-     },
-     {
-      "side": "매수",
-      "code": "0148J0",
-      "name": "TIGER 코리아휴머노이드로봇산업",
-      "qty": 5083,
-      "ref": 9935.0,
-      "limit": 10030,
-      "bound": "상한",
-      "amount": 50499605.0,
-      "reason": "목표 비중 10%"
-     }
-    ],
+    "orders": [],
     "rejected": 0,
     "exit_guide": [
      {
       "code": "0148J0",
       "name": "TIGER 코리아휴머노이드로봇산업",
       "core": false,
-      "stop": null,
+      "stop": 8919.0,
       "trend": 9435.0,
       "rank": null,
       "n": 17,
@@ -618,28 +570,6 @@
       "until": null
      },
      {
-      "code": "069500",
-      "name": "KODEX 200",
-      "core": true,
-      "stop": null,
-      "trend": null,
-      "rank": null,
-      "n": 17,
-      "target": 0.0,
-      "until": null
-     },
-     {
-      "code": "133690",
-      "name": "TIGER 미국나스닥100",
-      "core": false,
-      "stop": 139590.0,
-      "trend": 201105.0,
-      "rank": 7,
-      "n": 17,
-      "target": 0.0,
-      "until": null
-     },
-     {
       "code": "418670",
       "name": "TIGER 글로벌AI사이버보안",
       "core": false,
@@ -657,7 +587,7 @@
     "discretionary": []
    },
    "us": {
-    "total": 503054.69,
+    "total": 502869.98,
     "cash": 372072.62,
     "data_date": "2026-12-28",
     "warnings": [],
@@ -689,33 +619,33 @@
       "name": "ANTHROPIC AI LAB ECOSYSTEM",
       "qty": 2201,
       "avg": 22.27,
-      "price": 23.22,
-      "value": 51107.219999999994,
-      "weight": 0.10159376508347431,
+      "price": 22.97,
+      "value": 50556.969999999994,
+      "weight": 0.10053686243111987,
       "target": 0.2061855670103093,
-      "pl_pct": 0.04265828468792088
+      "pl_pct": 0.03143242029636273
      },
      {
       "code": "CIBR",
       "name": "First Trust NASDAQ Cybersecurity ETF",
       "qty": 423,
       "avg": 116.27,
-      "price": 117.44,
-      "value": 49677.12,
-      "weight": 0.09875093302479697,
+      "price": 118.24,
+      "value": 50015.52,
+      "weight": 0.09946014275896922,
       "target": 0.2061855670103093,
-      "pl_pct": 0.0100627848972219
+      "pl_pct": 0.01694332157908307
      },
      {
       "code": "QQQ",
       "name": "Invesco QQQ Trust",
       "qty": 23,
       "avg": 650.96,
-      "price": 672.91,
-      "value": 15476.929999999998,
-      "weight": 0.030765899429344348,
+      "price": 674.09,
+      "value": 15504.070000000002,
+      "weight": 0.03083117031563507,
       "target": 0.051546391752577324,
-      "pl_pct": 0.03371942976526965
+      "pl_pct": 0.03553213715128423
      },
      {
       "code": "SPY",
@@ -724,7 +654,7 @@
       "avg": 721.45,
       "price": 736.04,
       "value": 14720.8,
-      "weight": 0.02926282229870474,
+      "weight": 0.029273570874125354,
       "target": 0.051546391752577324,
       "pl_pct": 0.020223161688266655
      }
@@ -734,22 +664,22 @@
       "side": "매수",
       "code": "ANTW",
       "name": "ANTHROPIC AI LAB ECOSYSTEM",
-      "qty": 2131,
-      "ref": 23.22,
-      "limit": 23.33,
+      "qty": 2177,
+      "ref": 22.97,
+      "limit": 23.08,
       "bound": "상한",
-      "amount": 49481.82,
+      "amount": 50005.689999999995,
       "reason": "목표 비중 21%"
      },
      {
       "side": "매수",
       "code": "CIBR",
       "name": "First Trust NASDAQ Cybersecurity ETF",
-      "qty": 433,
-      "ref": 117.44,
-      "limit": 118.02,
+      "qty": 427,
+      "ref": 118.24,
+      "limit": 118.83,
       "bound": "상한",
-      "amount": 50851.52,
+      "amount": 50488.479999999996,
       "reason": "목표 비중 21%"
      },
      {
@@ -757,10 +687,10 @@
       "code": "QQQ",
       "name": "Invesco QQQ Trust",
       "qty": 14,
-      "ref": 672.91,
-      "limit": 676.27,
+      "ref": 674.09,
+      "limit": 677.46,
       "bound": "상한",
-      "amount": 9420.74,
+      "amount": 9437.26,
       "reason": "목표 비중 5%"
      },
      {
@@ -906,15 +836,42 @@
     },
     {
      "date": "2026-12-28",
-     "kr_total": 505076287.0,
-     "kr_cash": 277956797.0,
+     "kr_total": 505205632.0,
+     "kr_cash": 247907162.0,
      "kodex200": 79630.0,
-     "us_total": 503054.69,
+     "us_total": 502869.98,
      "us_cash": 372072.62,
-     "voo": 676.73
+     "voo": 676.67
     }
    ],
    "fills": [
+    {
+     "date": "2026-12-28",
+     "market": "kr",
+     "side": "매도",
+     "code": "069500",
+     "name": "KODEX 200",
+     "qty": 119,
+     "price": 79700.0
+    },
+    {
+     "date": "2026-12-28",
+     "market": "kr",
+     "side": "매도",
+     "code": "133690",
+     "name": "TIGER 미국나스닥100",
+     "qty": 64,
+     "price": 164407.0
+    },
+    {
+     "date": "2026-12-28",
+     "market": "kr",
+     "side": "매수",
+     "code": "0148J0",
+     "name": "TIGER 코리아휴머노이드로봇산업",
+     "qty": 5050,
+     "price": 9910.0
+    },
     {
      "date": "2026-12-23",
      "market": "kr",
