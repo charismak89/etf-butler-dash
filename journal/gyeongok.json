@@ -632,6 +632,83 @@
  ],
  "days": [
   {
+   "date": "2026-12-29",
+   "summary": "매매 없음, 코스피 +1.93%",
+   "total": [
+    {
+     "label": "국내",
+     "pct": 0.29
+    },
+    {
+     "label": "해외",
+     "pct": 0.0
+    }
+   ],
+   "us": {
+    "chips": [
+     {
+      "label": "나스닥(QQQ)",
+      "value": 680.11,
+      "pct": 0.21
+     },
+     {
+      "label": "S&P500(SPY)",
+      "value": 739.26,
+      "pct": 0.09
+     },
+     {
+      "label": "다우(DIA)",
+      "value": 503.81,
+      "pct": -0.05
+     }
+    ],
+    "notes": [
+     "해외 목표 종목 간밤: VOO +0.07%, QQQ +0.21%, SOXX +0.53%, CIBR +0.29%"
+    ]
+   },
+   "kr": {
+    "chips": [
+     {
+      "label": "코스피",
+      "value": 5238.44,
+      "pct": 1.93
+     },
+     {
+      "label": "코스닥(ETF)",
+      "value": 12270.0,
+      "pct": 4.25
+     },
+     {
+      "label": "달러선물(ETF)",
+      "value": null,
+      "pct": -2.55
+     }
+    ],
+    "notes": [
+     "코스피 +1.93%, 코스닥(ETF) +4.25%(2일 연속 상승)",
+     "테마 ETF 중 강세 전고체 +7.83%, 약세 중국 과창판 -0.91%"
+    ]
+   },
+   "trades": [],
+   "hidden": [],
+   "review": [],
+   "lessons": [],
+   "tags": [],
+   "auto": {
+    "summary": "매매 없음, 코스피 +1.93%",
+    "us_notes": [
+     "해외 목표 종목 간밤: VOO +0.07%, QQQ +0.21%, SOXX +0.53%, CIBR +0.29%"
+    ],
+    "kr_notes": [
+     "코스피 +1.93%, 코스닥(ETF) +4.25%(2일 연속 상승)",
+     "테마 ETF 중 강세 전고체 +7.83%, 약세 중국 과창판 -0.91%"
+    ]
+   },
+   "by": "bot",
+   "edited_at": null,
+   "updated_at": "2026-12-29T16:24:08+09:00"
+  },
+  {
    "date": "2026-12-28",
    "summary": "매매 없음, 코스피 -2.29%",
    "total": [
@@ -689,7 +766,85 @@
      "테마 ETF 중 강세 바이오 +1.81%, 약세 중국 과창판 -3.48%"
     ]
    },
-   "trades": [],
+   "trades": [
+    {
+     "id": "kr:2026-12-28:069500:SELL:119:79700",
+     "market": "kr",
+     "side": "SELL",
+     "code": "069500",
+     "name": "KODEX 200",
+     "price": 79700.0,
+     "qty": 119,
+     "reason": "",
+     "stop": null
+    },
+    {
+     "id": "kr:2026-12-28:133690:SELL:64:164407",
+     "market": "kr",
+     "side": "SELL",
+     "code": "133690",
+     "name": "TIGER 미국나스닥100",
+     "price": 164407.0,
+     "qty": 64,
+     "reason": "",
+     "stop": null
+    },
+    {
+     "id": "kr:2026-12-28:0148J0:BUY:5050:9910",
+     "market": "kr",
+     "side": "BUY",
+     "code": "0148J0",
+     "name": "TIGER 코리아휴머노이드로봇산업",
+     "price": 9910.0,
+     "qty": 5050,
+     "reason": "",
+     "stop": 8919.0
+    },
+    {
+     "id": "us:2026-12-28:SPY:SELL:20:735.6",
+     "market": "us",
+     "side": "SELL",
+     "code": "SPY",
+     "name": "SS SPDR S&P 500 TRUST",
+     "price": 735.6,
+     "qty": 20,
+     "reason": "",
+     "stop": null
+    },
+    {
+     "id": "us:2026-12-28:QQQ:SELL:23:673.86",
+     "market": "us",
+     "side": "SELL",
+     "code": "QQQ",
+     "name": "INVESCO QQQ TRUST",
+     "price": 673.86,
+     "qty": 23,
+     "reason": "",
+     "stop": null
+    },
+    {
+     "id": "us:2026-12-28:CIBR:SELL:423:118",
+     "market": "us",
+     "side": "SELL",
+     "code": "CIBR",
+     "name": "FIRST TRUST NASDAQ CYBERSECURITY",
+     "price": 118.0,
+     "qty": 423,
+     "reason": "",
+     "stop": null
+    },
+    {
+     "id": "us:2026-12-28:ANTW:SELL:2201:22.965",
+     "market": "us",
+     "side": "SELL",
+     "code": "ANTW",
+     "name": "ANTHROPIC AI LAB ECOSYSTEM",
+     "price": 22.965,
+     "qty": 2201,
+     "reason": "",
+     "stop": null
+    }
+   ],
    "hidden": [],
    "review": [],
    "lessons": [],
@@ -706,7 +861,7 @@
    },
    "by": "bot",
    "edited_at": null,
-   "updated_at": "2026-12-28T16:25:14+09:00"
+   "updated_at": "2026-12-29T16:24:08+09:00"
   },
   {
    "date": "2026-12-25",
