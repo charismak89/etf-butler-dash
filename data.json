@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "asof": "2026-12-30",
- "generated_at": "2026-12-30T16:25+09:00",
+ "generated_at": "2026-12-31T01:04+09:00",
  "round": {
   "id": 1,
   "start": "2026-12-07",
@@ -140,7 +140,7 @@
     "discretionary": []
    },
    "us": {
-    "total": 530847.39,
+    "total": 529251.79,
     "cash": 31156.34,
     "data_date": "2026-12-30",
     "warnings": [],
@@ -177,55 +177,55 @@
       "name": "Anthropic AI Lab Ecosystem ETF",
       "qty": 3763,
       "avg": 22.32,
-      "price": 22.77,
-      "value": 85683.51,
-      "weight": 0.16140893148217228,
+      "price": 22.54,
+      "value": 84818.01999999999,
+      "weight": 0.1602602421051802,
       "target": 0.10309278350515465,
-      "pl_pct": 0.020161290322580516
+      "pl_pct": 0.009856630824372603
      },
      {
       "code": "CIBR",
       "name": "First Trust NASDAQ Cybersecurity ETF",
       "qty": 655,
       "avg": 110.7,
-      "price": 122.3,
-      "value": 80106.5,
-      "weight": 0.15090306839410098,
+      "price": 125.86,
+      "value": 82438.3,
+      "weight": 0.15576385674576557,
       "target": 0.1515463917525773,
-      "pl_pct": 0.10478771454381208
+      "pl_pct": 0.13694670280036125
      },
      {
       "code": "QQQ",
       "name": "Invesco QQQ Trust",
       "qty": 306,
       "avg": 644.84,
-      "price": 676.98,
-      "value": 207155.88,
-      "weight": 0.3902362221277946,
+      "price": 672.705,
+      "value": 205847.73,
+      "weight": 0.3889410180360467,
       "target": 0.4020618556701031,
-      "pl_pct": 0.04984182122697112
+      "pl_pct": 0.043212269710315665
      },
      {
       "code": "SOXX",
       "name": "iShares Semiconductor ETF",
       "qty": 716,
       "avg": 130.36,
-      "price": 141.05,
-      "value": 100991.8,
-      "weight": 0.19024639077532246,
+      "price": 138.78,
+      "value": 99366.48,
+      "weight": 0.18774897294159362,
       "target": 0.10309278350515465,
-      "pl_pct": 0.082003682111077
+      "pl_pct": 0.0645903651426818
      },
      {
       "code": "VOO",
       "name": "Vanguard S&P 500 ETF",
       "qty": 38,
       "avg": 665.3,
-      "price": 677.72,
-      "value": 25753.36,
-      "weight": 0.048513679232745216,
+      "price": 674.34,
+      "value": 25624.920000000002,
+      "weight": 0.04841725712443977,
       "target": 0.050515463917525774,
-      "pl_pct": 0.018668269953404648
+      "pl_pct": 0.013587855102961122
      }
     ],
     "orders": [
@@ -233,22 +233,22 @@
       "side": "매도",
       "code": "ANTW",
       "name": "Anthropic AI Lab Ecosystem ETF",
-      "qty": 1432,
-      "ref": 22.77,
-      "limit": 22.66,
+      "qty": 1415,
+      "ref": 22.54,
+      "limit": 22.43,
       "bound": "하한",
-      "amount": 32606.64,
+      "amount": 31894.1,
       "reason": "목표 비중 10%로 축소"
      },
      {
       "side": "매도",
       "code": "SOXX",
       "name": "iShares Semiconductor ETF",
-      "qty": 340,
-      "ref": 141.05,
-      "limit": 140.35,
+      "qty": 335,
+      "ref": 138.78,
+      "limit": 138.09,
       "bound": "하한",
-      "amount": 47957.00000000001,
+      "amount": 46491.3,
       "reason": "목표 비중 10%로 축소"
      }
     ],
@@ -404,9 +404,9 @@
      "kr_total": 539520523.0,
      "kr_cash": 223830738.0,
      "kodex200": 79720.0,
-     "us_total": 530847.39,
+     "us_total": 529251.79,
      "us_cash": 31156.34,
-     "voo": 677.72
+     "voo": 674.34
     }
    ],
    "fills": [
@@ -511,8 +511,8 @@
    "name": "경옥",
    "weekly": true,
    "kr": {
-    "total": 508080107.0,
-    "cash": 247907162.0,
+    "total": 507668144.0,
+    "cash": 478010404.0,
     "data_date": "2026-12-30",
     "warnings": [],
     "targets": [
@@ -524,120 +524,32 @@
     ],
     "positions": [
      {
-      "code": "0148J0",
-      "name": "TIGER 코리아휴머노이드로봇산업",
-      "qty": 5050,
-      "avg": 9910.0,
-      "price": 10245.0,
-      "value": 51737250.0,
-      "weight": 0.10182892281590548,
-      "target": 0.0,
-      "pl_pct": 0.0338042381432897
-     },
-     {
-      "code": "0168K0",
-      "name": "TIGER 기술이전바이오액티브",
-      "qty": 8770,
-      "avg": 5749.0,
-      "price": 6105.0,
-      "value": 53540850.0,
-      "weight": 0.10537875674002722,
-      "target": 0.0,
-      "pl_pct": 0.0619238128370152
-     },
-     {
       "code": "0271B0",
       "name": "TIGER 글로벌LLM액티브",
-      "qty": 7665,
+      "qty": 2284,
       "avg": 13267.0,
       "price": 12985.0,
-      "value": 99530025.0,
-      "weight": 0.1958943552970083,
+      "value": 29657740.0,
+      "weight": 0.05841954109297037,
       "target": 0.0,
       "pl_pct": -0.021255747343031595
-     },
-     {
-      "code": "418670",
-      "name": "TIGER 글로벌AI사이버보안",
-      "qty": 2161,
-      "avg": 23124.0,
-      "price": 25620.0,
-      "value": 55364820.0,
-      "weight": 0.10896868276718419,
-      "target": 0.0,
-      "pl_pct": 0.10793980280228332
      }
     ],
     "orders": [
      {
       "side": "매도",
-      "code": "0148J0",
-      "name": "TIGER 코리아휴머노이드로봇산업",
-      "qty": 5050,
-      "ref": 10245.0,
-      "limit": 10145,
-      "bound": "하한",
-      "amount": 51737250.0,
-      "reason": "목표 비중 0, 전량 매도"
-     },
-     {
-      "side": "매도",
-      "code": "0168K0",
-      "name": "TIGER 기술이전바이오액티브",
-      "qty": 8770,
-      "ref": 6105.0,
-      "limit": 6045,
-      "bound": "하한",
-      "amount": 53540850.0,
-      "reason": "목표 비중 0, 전량 매도"
-     },
-     {
-      "side": "매도",
       "code": "0271B0",
       "name": "TIGER 글로벌LLM액티브",
-      "qty": 7665,
+      "qty": 2284,
       "ref": 12985.0,
       "limit": 12860,
       "bound": "하한",
-      "amount": 99530025.0,
-      "reason": "목표 비중 0, 전량 매도"
-     },
-     {
-      "side": "매도",
-      "code": "418670",
-      "name": "TIGER 글로벌AI사이버보안",
-      "qty": 2161,
-      "ref": 25620.0,
-      "limit": 25365,
-      "bound": "하한",
-      "amount": 55364820.0,
+      "amount": 29657740.0,
       "reason": "목표 비중 0, 전량 매도"
      }
     ],
     "rejected": 0,
     "exit_guide": [
-     {
-      "code": "0148J0",
-      "name": "TIGER 코리아휴머노이드로봇산업",
-      "core": false,
-      "stop": 8919.0,
-      "trend": 8895.0,
-      "rank": null,
-      "n": 16,
-      "target": 0.0,
-      "until": null
-     },
-     {
-      "code": "0168K0",
-      "name": "TIGER 기술이전바이오액티브",
-      "core": false,
-      "stop": 5174.1,
-      "trend": 6950.0,
-      "rank": null,
-      "n": 16,
-      "target": 0.0,
-      "until": null
-     },
      {
       "code": "0271B0",
       "name": "TIGER 글로벌LLM액티브",
@@ -656,17 +568,6 @@
       "stop": null,
       "trend": null,
       "rank": null,
-      "n": 16,
-      "target": 0.0,
-      "until": null
-     },
-     {
-      "code": "418670",
-      "name": "TIGER 글로벌AI사이버보안",
-      "core": false,
-      "stop": 20811.600000000002,
-      "trend": 18785.0,
-      "rank": 1,
       "n": 16,
       "target": 0.0,
       "until": null
@@ -840,15 +741,51 @@
     },
     {
      "date": "2026-12-30",
-     "kr_total": 508080107.0,
-     "kr_cash": 247907162.0,
+     "kr_total": 507668144.0,
+     "kr_cash": 478010404.0,
      "kodex200": 79720.0,
      "us_total": 502416.6881375,
      "us_cash": 502416.6881375,
-     "voo": 677.72
+     "voo": 674.34
     }
    ],
    "fills": [
+    {
+     "date": "2026-12-30",
+     "market": "kr",
+     "side": "매도",
+     "code": "0271B0",
+     "name": "TIGER 글로벌LLM액티브",
+     "qty": 5381,
+     "price": 13158.0
+    },
+    {
+     "date": "2026-12-30",
+     "market": "kr",
+     "side": "매도",
+     "code": "0168K0",
+     "name": "TIGER 기술이전바이오액티브",
+     "qty": 8770,
+     "price": 5999.0
+    },
+    {
+     "date": "2026-12-30",
+     "market": "kr",
+     "side": "매도",
+     "code": "0148J0",
+     "name": "TIGER 코리아휴머노이드로봇산업",
+     "qty": 5050,
+     "price": 10080.0
+    },
+    {
+     "date": "2026-12-30",
+     "market": "kr",
+     "side": "매도",
+     "code": "418670",
+     "name": "TIGER 글로벌AI사이버보안",
+     "qty": 2161,
+     "price": 25748.0
+    },
     {
      "date": "2026-12-28",
      "market": "kr",
@@ -1043,11 +980,41 @@
     "title": "국내 장 시간 변경 10:00~15:30"
    },
    {
+    "date": "2027-01-06",
+    "kind": "MKT",
+    "title": "국내 장 시간 변경 10:00~15:30"
+   },
+   {
+    "date": "2027-01-07",
+    "kind": "MKT",
+    "title": "국내 장 시간 변경 10:00~15:30"
+   },
+   {
+    "date": "2027-01-08",
+    "kind": "MKT",
+    "title": "국내 장 시간 변경 10:00~15:30"
+   },
+   {
     "date": "2027-01-08",
     "kind": "ECO",
     "title": "미국 12월 고용지표",
     "time": "22:30",
     "src": "https://www.bls.gov/schedule/news_release/empsit.htm"
+   },
+   {
+    "date": "2027-01-11",
+    "kind": "MKT",
+    "title": "국내 장 시간 변경 10:00~15:30"
+   },
+   {
+    "date": "2027-01-12",
+    "kind": "MKT",
+    "title": "국내 장 시간 변경 10:00~15:30"
+   },
+   {
+    "date": "2027-01-13",
+    "kind": "MKT",
+    "title": "국내 장 시간 변경 10:00~15:30"
    },
    {
     "date": "2027-01-13",
