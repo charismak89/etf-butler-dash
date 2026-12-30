@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "asof": "2026-12-29",
- "generated_at": "2026-12-30T09:01+09:00",
+ "generated_at": "2026-12-30T09:03+09:00",
  "round": {
   "id": 1,
   "start": "2026-12-07",
@@ -140,8 +140,8 @@
     "discretionary": []
    },
    "us": {
-    "total": 529839.990675,
-    "cash": 31156.460675000002,
+    "total": 529694.21,
+    "cash": 31156.34,
     "data_date": "2026-12-29",
     "warnings": [],
     "targets": [
@@ -179,7 +179,7 @@
       "avg": 22.32,
       "price": 23.16,
       "value": 87151.08,
-      "weight": 0.16448565894199904,
+      "weight": 0.1645309281368207,
       "target": 0.10309278350515465,
       "pl_pct": 0.037634408602150504
      },
@@ -188,44 +188,44 @@
       "name": "First Trust NASDAQ Cybersecurity ETF",
       "qty": 655,
       "avg": 110.7,
-      "price": 121.09,
-      "value": 79313.95,
-      "weight": 0.14969415558639967,
+      "price": 121.13,
+      "value": 79340.15,
+      "weight": 0.1497848164132283,
       "target": 0.1515463917525773,
-      "pl_pct": 0.09385727190605242
+      "pl_pct": 0.09421860885275501
      },
      {
       "code": "QQQ",
       "name": "Invesco QQQ Trust",
       "qty": 306,
       "avg": 644.84,
-      "price": 674.41,
-      "value": 206369.46,
-      "weight": 0.38949392954860124,
+      "price": 674.16,
+      "value": 206292.96,
+      "weight": 0.3894567018204711,
       "target": 0.4020618556701031,
-      "pl_pct": 0.04585633645555487
+      "pl_pct": 0.04546864338440537
      },
      {
       "code": "SOXX",
       "name": "iShares Semiconductor ETF",
       "qty": 716,
       "avg": 130.36,
-      "price": 139.86,
-      "value": 100139.76000000001,
-      "weight": 0.18900000332633443,
+      "price": 139.73,
+      "value": 100046.68,
+      "weight": 0.18887629524966867,
       "target": 0.10309278350515465,
-      "pl_pct": 0.07287511506597122
+      "pl_pct": 0.0718778766492787
      },
      {
       "code": "VOO",
       "name": "Vanguard S&P 500 ETF",
       "qty": 38,
       "avg": 665.3,
-      "price": 676.56,
-      "value": 25709.28,
-      "weight": 0.0485227246951427,
+      "price": 676.5,
+      "value": 25707.0,
+      "weight": 0.048531774587454904,
       "target": 0.050515463917525774,
-      "pl_pct": 0.01692469562603338
+      "pl_pct": 0.016834510747031572
      }
     ],
     "orders": [
@@ -244,11 +244,11 @@
       "side": "매도",
       "code": "SOXX",
       "name": "iShares Semiconductor ETF",
-      "qty": 338,
-      "ref": 139.86,
-      "limit": 139.17,
+      "qty": 337,
+      "ref": 139.73,
+      "limit": 139.04,
       "bound": "하한",
-      "amount": 47272.68000000001,
+      "amount": 47089.009999999995,
       "reason": "목표 비중 10%로 축소"
      }
     ],
@@ -395,9 +395,9 @@
      "kr_total": 529459473.0,
      "kr_cash": 223830738.0,
      "kodex200": 81115.0,
-     "us_total": 529839.990675,
-     "us_cash": 31156.460675000002,
-     "voo": 676.56
+     "us_total": 529694.21,
+     "us_cash": 31156.34,
+     "voo": 676.5
     }
    ],
    "fills": [
@@ -672,10 +672,10 @@
       "code": "CIBR",
       "name": "First Trust NASDAQ Cybersecurity ETF",
       "qty": 829,
-      "ref": 121.09,
-      "limit": 121.69,
+      "ref": 121.13,
+      "limit": 121.73,
       "bound": "상한",
-      "amount": 100383.61,
+      "amount": 100416.76999999999,
       "reason": "목표 비중 21%"
      },
      {
@@ -683,10 +683,10 @@
       "code": "QQQ",
       "name": "Invesco QQQ Trust",
       "qty": 37,
-      "ref": 674.41,
-      "limit": 677.78,
+      "ref": 674.16,
+      "limit": 677.53,
       "bound": "상한",
-      "amount": 24953.17,
+      "amount": 24943.92,
       "reason": "목표 비중 5%"
      },
      {
@@ -694,10 +694,10 @@
       "code": "SPY",
       "name": "SPDR S&P 500 ETF Trust",
       "qty": 34,
-      "ref": 735.91,
-      "limit": 739.58,
+      "ref": 735.88,
+      "limit": 739.55,
       "bound": "상한",
-      "amount": 25020.94,
+      "amount": 25019.92,
       "reason": "목표 비중 5%"
      }
     ],
@@ -846,7 +846,7 @@
      "kodex200": 81115.0,
      "us_total": 502416.6881375,
      "us_cash": 502416.6881375,
-     "voo": 676.56
+     "voo": 676.5
     }
    ],
    "fills": [
