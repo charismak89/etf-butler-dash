@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "asof": "2026-12-29",
- "generated_at": "2026-12-30T09:03+09:00",
+ "generated_at": "2026-12-30T11:48+09:00",
  "round": {
   "id": 1,
   "start": "2026-12-07",
@@ -140,9 +140,9 @@
     "discretionary": []
    },
    "us": {
-    "total": 529694.21,
+    "total": 529619.87,
     "cash": 31156.34,
-    "data_date": "2026-12-29",
+    "data_date": "2026-12-30",
     "warnings": [],
     "targets": [
      {
@@ -177,55 +177,55 @@
       "name": "Anthropic AI Lab Ecosystem ETF",
       "qty": 3763,
       "avg": 22.32,
-      "price": 23.16,
-      "value": 87151.08,
-      "weight": 0.1645309281368207,
+      "price": 22.76,
+      "value": 85645.88,
+      "weight": 0.16171198410663862,
       "target": 0.10309278350515465,
-      "pl_pct": 0.037634408602150504
+      "pl_pct": 0.01971326164874565
      },
      {
       "code": "CIBR",
       "name": "First Trust NASDAQ Cybersecurity ETF",
       "qty": 655,
       "avg": 110.7,
-      "price": 121.13,
-      "value": 79340.15,
-      "weight": 0.1497848164132283,
+      "price": 121.85,
+      "value": 79811.75,
+      "weight": 0.15069629090766554,
       "target": 0.1515463917525773,
-      "pl_pct": 0.09421860885275501
+      "pl_pct": 0.1007226738934055
      },
      {
       "code": "QQQ",
       "name": "Invesco QQQ Trust",
       "qty": 306,
       "avg": 644.84,
-      "price": 674.16,
-      "value": 206292.96,
-      "weight": 0.3894567018204711,
+      "price": 675.81,
+      "value": 206797.86,
+      "weight": 0.390464693101488,
       "target": 0.4020618556701031,
-      "pl_pct": 0.04546864338440537
+      "pl_pct": 0.048027417653991655
      },
      {
       "code": "SOXX",
       "name": "iShares Semiconductor ETF",
       "qty": 716,
       "avg": 130.36,
-      "price": 139.73,
-      "value": 100046.68,
-      "weight": 0.18887629524966867,
+      "price": 140.32,
+      "value": 100469.12,
+      "weight": 0.18970043552180169,
       "target": 0.10309278350515465,
-      "pl_pct": 0.0718778766492787
+      "pl_pct": 0.07640380484811282
      },
      {
       "code": "VOO",
       "name": "Vanguard S&P 500 ETF",
       "qty": 38,
       "avg": 665.3,
-      "price": 676.5,
-      "value": 25707.0,
-      "weight": 0.048531774587454904,
+      "price": 677.34,
+      "value": 25738.920000000002,
+      "weight": 0.04859885638354166,
       "target": 0.050515463917525774,
-      "pl_pct": 0.016834510747031572
+      "pl_pct": 0.018097099053058896
      }
     ],
     "orders": [
@@ -233,22 +233,22 @@
       "side": "매도",
       "code": "ANTW",
       "name": "Anthropic AI Lab Ecosystem ETF",
-      "qty": 1476,
-      "ref": 23.16,
-      "limit": 23.05,
+      "qty": 1437,
+      "ref": 22.76,
+      "limit": 22.65,
       "bound": "하한",
-      "amount": 34184.16,
+      "amount": 32706.120000000003,
       "reason": "목표 비중 10%로 축소"
      },
      {
       "side": "매도",
       "code": "SOXX",
       "name": "iShares Semiconductor ETF",
-      "qty": 337,
-      "ref": 139.73,
-      "limit": 139.04,
+      "qty": 339,
+      "ref": 140.32,
+      "limit": 139.62,
       "bound": "하한",
-      "amount": 47089.009999999995,
+      "amount": 47568.479999999996,
       "reason": "목표 비중 10%로 축소"
      }
     ],
@@ -398,6 +398,15 @@
      "us_total": 529694.21,
      "us_cash": 31156.34,
      "voo": 676.5
+    },
+    {
+     "date": "2026-12-30",
+     "kr_total": null,
+     "kr_cash": null,
+     "kodex200": null,
+     "us_total": 529619.87,
+     "us_cash": 31156.34,
+     "voo": 677.34
     }
    ],
    "fills": [
@@ -508,24 +517,9 @@
     "warnings": [],
     "targets": [
      {
-      "code": "0271B0",
-      "name": "TIGER 글로벌LLM액티브",
-      "weight": 0.2061855670103093
-     },
-     {
-      "code": "418670",
-      "name": "TIGER 글로벌AI사이버보안",
-      "weight": 0.10309278350515465
-     },
-     {
-      "code": "0168K0",
-      "name": "TIGER 기술이전바이오액티브",
-      "weight": 0.10309278350515465
-     },
-     {
-      "code": "0148J0",
-      "name": "TIGER 코리아휴머노이드로봇산업",
-      "weight": 0.10309278350515465
+      "code": "069500",
+      "name": "KODEX 200",
+      "weight": 0.0
      }
     ],
     "positions": [
@@ -537,7 +531,7 @@
       "price": 10110.0,
       "value": 51055500.0,
       "weight": 0.10076955428261605,
-      "target": 0.10309278350515465,
+      "target": 0.0,
       "pl_pct": 0.020181634712411745
      },
      {
@@ -548,7 +542,7 @@
       "price": 5910.0,
       "value": 51830700.0,
       "weight": 0.10229958647268145,
-      "target": 0.10309278350515465,
+      "target": 0.0,
       "pl_pct": 0.02800487041224553
      },
      {
@@ -559,7 +553,7 @@
       "price": 13365.0,
       "value": 102442725.0,
       "weight": 0.20219384273480054,
-      "target": 0.2061855670103093,
+      "target": 0.0,
       "pl_pct": 0.007386749076656374
      },
      {
@@ -570,11 +564,56 @@
       "price": 24720.0,
       "value": 53419920.0,
       "weight": 0.10543627088585965,
-      "target": 0.10309278350515465,
+      "target": 0.0,
       "pl_pct": 0.0690192008303061
      }
     ],
-    "orders": [],
+    "orders": [
+     {
+      "side": "매도",
+      "code": "0148J0",
+      "name": "TIGER 코리아휴머노이드로봇산업",
+      "qty": 5050,
+      "ref": 10110.0,
+      "limit": 10010,
+      "bound": "하한",
+      "amount": 51055500.0,
+      "reason": "목표 비중 0, 전량 매도"
+     },
+     {
+      "side": "매도",
+      "code": "0168K0",
+      "name": "TIGER 기술이전바이오액티브",
+      "qty": 8770,
+      "ref": 5910.0,
+      "limit": 5855,
+      "bound": "하한",
+      "amount": 51830700.0,
+      "reason": "목표 비중 0, 전량 매도"
+     },
+     {
+      "side": "매도",
+      "code": "0271B0",
+      "name": "TIGER 글로벌LLM액티브",
+      "qty": 7665,
+      "ref": 13365.0,
+      "limit": 13235,
+      "bound": "하한",
+      "amount": 102442725.0,
+      "reason": "목표 비중 0, 전량 매도"
+     },
+     {
+      "side": "매도",
+      "code": "418670",
+      "name": "TIGER 글로벌AI사이버보안",
+      "qty": 2161,
+      "ref": 24720.0,
+      "limit": 24475,
+      "bound": "하한",
+      "amount": 53419920.0,
+      "reason": "목표 비중 0, 전량 매도"
+     }
+    ],
     "rejected": 0,
     "exit_guide": [
      {
@@ -585,7 +624,7 @@
       "trend": 9300.0,
       "rank": null,
       "n": 16,
-      "target": 0.10309278350515465,
+      "target": 0.0,
       "until": null
      },
      {
@@ -596,7 +635,7 @@
       "trend": 6780.0,
       "rank": null,
       "n": 16,
-      "target": 0.10309278350515465,
+      "target": 0.0,
       "until": null
      },
      {
@@ -607,7 +646,18 @@
       "trend": null,
       "rank": null,
       "n": 16,
-      "target": 0.2061855670103093,
+      "target": 0.0,
+      "until": null
+     },
+     {
+      "code": "069500",
+      "name": "KODEX 200",
+      "core": true,
+      "stop": null,
+      "trend": null,
+      "rank": null,
+      "n": 16,
+      "target": 0.0,
       "until": null
      },
      {
@@ -618,89 +668,29 @@
       "trend": 18420.0,
       "rank": 1,
       "n": 16,
-      "target": 0.10309278350515465,
+      "target": 0.0,
       "until": null
      }
     ],
     "review_count": 14,
-    "plan_basis": "기준: 일지 계획(12/28 승인, 1/10까지)",
+    "plan_basis": "기준: 일지 계획(12/30 승인, 1/12까지)",
     "plan_held": [],
     "discretionary": []
    },
    "us": {
     "total": 502416.6881375,
     "cash": 502416.6881375,
-    "data_date": "2026-12-29",
+    "data_date": "2026-12-30",
     "warnings": [],
     "targets": [
      {
-      "code": "ANTW",
-      "name": "Anthropic AI Lab Ecosystem ETF",
-      "weight": 0.2061855670103093
-     },
-     {
-      "code": "CIBR",
-      "name": "First Trust NASDAQ Cybersecurity ETF",
-      "weight": 0.2061855670103093
-     },
-     {
-      "code": "QQQ",
-      "name": "Invesco QQQ Trust",
-      "weight": 0.051546391752577324
-     },
-     {
       "code": "SPY",
       "name": "SPDR S&P 500 ETF Trust",
-      "weight": 0.051546391752577324
+      "weight": 0.0
      }
     ],
     "positions": [],
-    "orders": [
-     {
-      "side": "매수",
-      "code": "ANTW",
-      "name": "Anthropic AI Lab Ecosystem ETF",
-      "qty": 4338,
-      "ref": 23.16,
-      "limit": 23.27,
-      "bound": "상한",
-      "amount": 100468.08,
-      "reason": "목표 비중 21%"
-     },
-     {
-      "side": "매수",
-      "code": "CIBR",
-      "name": "First Trust NASDAQ Cybersecurity ETF",
-      "qty": 829,
-      "ref": 121.13,
-      "limit": 121.73,
-      "bound": "상한",
-      "amount": 100416.76999999999,
-      "reason": "목표 비중 21%"
-     },
-     {
-      "side": "매수",
-      "code": "QQQ",
-      "name": "Invesco QQQ Trust",
-      "qty": 37,
-      "ref": 674.16,
-      "limit": 677.53,
-      "bound": "상한",
-      "amount": 24943.92,
-      "reason": "목표 비중 5%"
-     },
-     {
-      "side": "매수",
-      "code": "SPY",
-      "name": "SPDR S&P 500 ETF Trust",
-      "qty": 34,
-      "ref": 735.88,
-      "limit": 739.55,
-      "bound": "상한",
-      "amount": 25019.92,
-      "reason": "목표 비중 5%"
-     }
-    ],
+    "orders": [],
     "rejected": 0
    },
    "equity": [
@@ -844,9 +834,18 @@
      "kr_total": 506656007.0,
      "kr_cash": 247907162.0,
      "kodex200": 81115.0,
+     "us_total": 502416.6881,
+     "us_cash": 502416.6881,
+     "voo": 676.5
+    },
+    {
+     "date": "2026-12-30",
+     "kr_total": null,
+     "kr_cash": null,
+     "kodex200": null,
      "us_total": 502416.6881375,
      "us_cash": 502416.6881375,
-     "voo": 676.5
+     "voo": 677.34
     }
    ],
    "fills": [
